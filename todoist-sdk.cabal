@@ -44,12 +44,12 @@ library todoist-sdk-internal
     NoImplicitPrelude
 
   build-depends:
-    , aeson         >=2.2.3.0   && <2.3
+    , aeson         >=2.2.3.0   && <2.4
     , base          >=4.7       && <5
     , bytestring    >=0.12.2.0  && <0.12.3
-    , req           >=3.13.4    && <3.14
+    , req           >=3.13.4    && <4.1
     , text          >=2.1.2     && <2.2
-    , transformers  >=0.6.1.1   && <0.6.2.0
+    , transformers  >=0.6.1.1   && <0.7
 
   ghc-options:
     -Wall
@@ -89,14 +89,14 @@ library
     NoImplicitPrelude
 
   build-depends:
-    , aeson                >=2.2.3.0   && <2.3
+    , aeson                >=2.2.3.0   && <2.4
     , base                 >=4.7       && <5
     , bytestring           >=0.12.2.0  && <0.12.3
-    , microlens            >=0.4.13    && <0.5
-    , req                  >=3.13.4    && <3.14
+    , microlens            >=0.4.13    && <0.6
+    , req                  >=3.13.4    && <4.1
     , text                 >=2.1.2     && <2.2
     , todoist-sdk-internal
-    , transformers         >=0.6.1.1   && <0.6.2.0
+    , transformers         >=0.6.1.1   && <0.7
 
   ghc-options:
     -Wall
@@ -129,7 +129,7 @@ test-suite todoist-sdk-test
     NoImplicitPrelude
 
   build-depends:
-    , aeson                >=2.2.3.0  && <2.3
+    , aeson                >=2.2.3.0  && <2.4
     , base                 >=4.7      && <5
     , bytestring           >=0.12.2.0 && <0.12.3
     , hspec                >=2.11
@@ -180,7 +180,7 @@ test-suite integration-tests
     , text                 >=2.1.2    && <2.2
     , todoist-sdk
     , todoist-sdk-internal
-    , transformers         >=0.6.1.1  && <0.6.2.0
+    , transformers         >=0.6.1.1  && <0.7
 
   build-tool-depends: hspec-discover:hspec-discover
   ghc-options:
